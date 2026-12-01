@@ -1,1 +1,14 @@
-# web_iq
+![Web IQ banner](99_assets/webiq_banner.png)
+
+# Web IQ
+
+A collection of explorations and demos using Microsoft Web IQ to retrieve public-web information with source URLs and citations.
+
+## Contents
+
+- [Exploration](00_exploration/README.md): API examples, prerequisites, and setup instructions.
+- [Demo](10_demo/README.md): coming soon.
+
+## License
+
+[MIT](LICENSE).
