@@ -7,7 +7,7 @@ A collection of explorations and demos using Microsoft Web IQ to retrieve public
 ## Contents
 
 - [Exploration](00_exploration/README.md): API examples, prerequisites, and setup instructions.
-- [Demo](10_demo/README.md): coming soon.
+- [Demo](10_demo/README.md): research workspace powered by Foundry's managed Copilot Harness and Web IQ MCP.
 
 ## License
 
